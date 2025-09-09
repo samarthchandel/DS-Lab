@@ -1,0 +1,32 @@
+'''basics of python'''
+
+
+'''print("hello world ")
+a = int(input("enter your number: "))
+
+if a > 0:
+    print(f"{a} is positive")
+elif a == 0:
+    print(f"{a} is zero")
+else:
+    print(f"{a} is negative")'''
+
+
+'''a = input("enter first number")
+b = input("enter second number")
+c = input("enter third number")
+if a > b and a > c:
+    print(f"{a} is the largest number")
+elif b > a and b > c:
+    print(f"{b} is the largest number")
+else:
+    print(f"{c} is the largest number")'''
+
+
+
+#factorial of a number
+fact = 1
+n = int(input("enter a number: "))
+for i in range(1, n+1):
+    fact = fact * i
+print(f"The factorial of {n} is {fact}")
